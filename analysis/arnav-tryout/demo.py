@@ -2,12 +2,15 @@ from inline import inline_f_into_g
 
 f = """
 def f(x):
-    y = x * x
+    x = 1
+    y = x * x * 2
     return y + 1
     """
 g = """def g(x):
+    x = 2
     y = f(x)
-    return y
+    z = x
+    return z
     """
 
 print("original functions:")
